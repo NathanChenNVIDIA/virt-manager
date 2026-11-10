@@ -935,6 +935,17 @@ c.add_compare(
        prerun_check="12.1.0",
 )
 
+
+c.add_compare(
+    """
+--hostdev 0:15:0.4,driver.name=vfio,driver.ats=on
+--hostdev 0:15:0.5,driver.name=vfio,driver.ats=off
+    """,
+    "hostdev-ats",
+    prerun_check="12.4.0",
+)
+
+
 # Need to extract from the many-devices test as it was fixed in libvirt 10.4.0
 c.add_compare(
     """

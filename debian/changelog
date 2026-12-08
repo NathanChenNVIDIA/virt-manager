@@ -1,3 +1,9 @@
+virt-manager (1:5.1.0+nvidia-unstable4-1) noble; urgency=medium
+
+  * NVIDIA: SAUCE: virtinst: add support for hostdev driver ats
+
+ -- Nathan Chen <nathanc@nvidia.com>  Tue, 08 Dec 2026 13:45:33 -0800
+
 virt-manager (1:5.1.0+nvidia-unstable3-1) noble; urgency=medium
 
   * NVIDIA: [Packaging]: Build with meson instead of pybuild
